@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Montfort University//Integrated Analytical Insights 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+
+BEGIN:VEVENT
+UID:integrated-analytical-insights-2027@dmu.ac.uk
+DTSTAMP:20261208T114500Z
+DTSTART:20270210T090000
+DTEND:20270210T153000
+SUMMARY:Integrated Analytical Insights - NMR, Mass Spectrometry & SEM Facility Day
+LOCATION:De Montfort University, Leicester, United Kingdom
+DESCRIPTION:Save the date for Integrated Analytical Insights - a facility day showcasing Nuclear Magnetic Resonance (NMR), Mass Spectrometry (MS) and Scanning Electron Microscopy (SEM) facilities at De Montfort University. Registration details, speakers and the full programme will be released in January 2027.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Integrated Analytical Insights Facility Day takes place in one week.
+END:VALARM
+END:VEVENT
+
+END:VCALENDAR
